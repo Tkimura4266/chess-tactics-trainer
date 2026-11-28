@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "source": "my games: all missed mates in <= 4, newest 10 material tactics each, excluding already-decided games (|eval| before opponent's move < 500cp)",
   "puzzles": [
     {
@@ -585,6 +585,26 @@
     {
       "id": 18,
       "type": "material_found",
+      "fen": "2rq1r2/1p1bbpRk/p2ppn1p/8/3NPP1P/2N1Q2B/PPP5/2K4R b - - 0 17",
+      "orientation": "black",
+      "san": "Kxg7",
+      "uci": "h7g7",
+      "best_san": "Kxg7",
+      "best_uci": "h7g7",
+      "prev_san": "Rxg7+",
+      "prev_uci": "g1g7",
+      "opponent": "SARAK0NOR",
+      "date": "2026-11-28",
+      "opening": "Sicilian Defense Open Najdorf Variation 6.Bg5 e6 7.Qf3 Be7 8.O O O",
+      "eval_before": -4,
+      "eval_after": 242,
+      "eval_prev": -4,
+      "lichess_url": "https://lichess.org/analysis/standard/2rq1r2%2F1p1bbpRk%2Fp2ppn1p%2F8%2F3NPP1P%2F2N1Q2B%2FPPP5%2F2K4R_b_-_-_0_17",
+      "game_url": "https://www.chess.com/game/live/188217830926"
+    },
+    {
+      "id": 19,
+      "type": "material_found",
       "fen": "2rq1rk1/pb1nbppp/1p1p1n2/3Np1B1/1PP1P3/3Q1N2/P3BPPP/R4RK1 b - - 11 12",
       "orientation": "black",
       "san": "Nxd5",
@@ -603,7 +623,7 @@
       "game_url": "https://www.chess.com/game/live/188131691530"
     },
     {
-      "id": 19,
+      "id": 20,
       "type": "material_found",
       "fen": "4k3/pr1qpp1n/1ppp2p1/6Bn/2PbP2P/2N5/PP3PQP/3R2RK w - - 0 20",
       "orientation": "white",
@@ -623,7 +643,7 @@
       "game_url": "https://www.chess.com/game/live/188124502658"
     },
     {
-      "id": 20,
+      "id": 21,
       "type": "material_found",
       "fen": "b7/Pk6/4p1p1/3Q3p/5PqP/3P4/5P2/4K3 b - - 2 48",
       "orientation": "black",
@@ -643,7 +663,7 @@
       "game_url": "https://www.chess.com/game/live/188069309092"
     },
     {
-      "id": 21,
+      "id": 22,
       "type": "material_found",
       "fen": "r3r2k/6pp/5q2/3Pp3/2PNQp2/P1R4P/6P1/R6K b - - 0 34",
       "orientation": "black",
@@ -663,7 +683,7 @@
       "game_url": "https://www.chess.com/game/live/188067414700"
     },
     {
-      "id": 22,
+      "id": 23,
       "type": "material_found",
       "fen": "8/p7/k4p1p/Pp4p1/1K5P/6P1/5P2/8 w - - 0 43",
       "orientation": "white",
@@ -683,7 +703,7 @@
       "game_url": "https://www.chess.com/game/live/188060511842"
     },
     {
-      "id": 23,
+      "id": 24,
       "type": "material_found",
       "fen": "rnb1kb1r/pp3Qpp/3pp3/2p5/2B1P3/3P4/PqP2PPP/RN2K1NR b KQkq - 0 7",
       "orientation": "black",
@@ -703,7 +723,7 @@
       "game_url": "https://www.chess.com/game/live/188060349906"
     },
     {
-      "id": 24,
+      "id": 25,
       "type": "material_found",
       "fen": "5k2/pp4r1/2n4N/3P3n/4QPbq/1P2P3/PB6/2R2RK1 w - - 3 32",
       "orientation": "white",
@@ -723,7 +743,7 @@
       "game_url": "https://www.chess.com/game/live/187987698034"
     },
     {
-      "id": 25,
+      "id": 26,
       "type": "material_found",
       "fen": "1r1r2k1/p4pp1/6qp/2pNbb2/2P3n1/1P2P1P1/PB3PBP/R1Q2RK1 w - - 7 19",
       "orientation": "white",
@@ -743,7 +763,7 @@
       "game_url": "https://www.chess.com/game/live/187914058078"
     },
     {
-      "id": 26,
+      "id": 27,
       "type": "material_found",
       "fen": "r1b1k1nr/pppp2pp/3b1p2/6q1/3P4/6P1/PPP1PPBP/RNBQ1RK1 w kq - 1 9",
       "orientation": "white",
@@ -761,26 +781,6 @@
       "eval_prev": 321,
       "lichess_url": "https://lichess.org/analysis/standard/r1b1k1nr%2Fpppp2pp%2F3b1p2%2F6q1%2F3P4%2F6P1%2FPPP1PPBP%2FRNBQ1RK1_w_kq_-_1_9",
       "game_url": "https://www.chess.com/game/live/187913778110"
-    },
-    {
-      "id": 27,
-      "type": "material_found",
-      "fen": "1r1r2k1/p1q2ppp/2p1pb2/8/8/8/PPQ1NPPP/2R2RK1 b - - 3 19",
-      "orientation": "black",
-      "san": "Rxb2",
-      "uci": "b8b2",
-      "best_san": "Rxb2",
-      "best_uci": "b8b2",
-      "prev_san": "Rc1",
-      "prev_uci": "d1c1",
-      "opponent": "Burymane",
-      "date": "2026-11-23",
-      "opening": "Sicilian Defense Smith Morra Gambit Accepted 4.Nxc3 Nc6 5.Nf3 d6",
-      "eval_before": 161,
-      "eval_after": 401,
-      "eval_prev": 161,
-      "lichess_url": "https://lichess.org/analysis/standard/1r1r2k1%2Fp1q2ppp%2F2p1pb2%2F8%2F8%2F8%2FPPQ1NPPP%2F2R2RK1_b_-_-_3_19",
-      "game_url": "https://www.chess.com/game/live/187832586914"
     },
     {
       "id": 28,
