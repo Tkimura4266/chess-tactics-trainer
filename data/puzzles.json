@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "source": "my games: all missed mates in <= 4, newest 10 material tactics each, excluding already-decided games (|eval| before opponent's move < 500cp)",
   "puzzles": [
     {
@@ -585,6 +585,46 @@
     {
       "id": 18,
       "type": "material_found",
+      "fen": "1r1q1rk1/5ppp/4p3/2n5/3b4/2N5/PPP1B1PP/R2QK2R b KQ - 1 18",
+      "orientation": "black",
+      "san": "Rxb2",
+      "uci": "b8b2",
+      "best_san": "Rxb2",
+      "best_uci": "b8b2",
+      "prev_san": "Be2",
+      "prev_uci": "b5e2",
+      "opponent": "str8r1d3r",
+      "date": "2026-11-30",
+      "opening": "Sicilian Defense 2.Nf3 d6 3.Bc4 Nf6 4.Nc3",
+      "eval_before": 182,
+      "eval_after": 487,
+      "eval_prev": 182,
+      "lichess_url": "https://lichess.org/analysis/standard/1r1q1rk1%2F5ppp%2F4p3%2F2n5%2F3b4%2F2N5%2FPPP1B1PP%2FR2QK2R_b_KQ_-_1_18",
+      "game_url": "https://www.chess.com/game/live/188372981680"
+    },
+    {
+      "id": 19,
+      "type": "material_found",
+      "fen": "r5k1/1r3p2/p3p3/RpB1P1bp/3P2qP/2P3P1/3Q2K1/R7 w - - 0 37",
+      "orientation": "white",
+      "san": "Qxg5+",
+      "uci": "d2g5",
+      "best_san": "Qxg5+",
+      "best_uci": "d2g5",
+      "prev_san": "Bxg5",
+      "prev_uci": "h6g5",
+      "opponent": "Lucasvaladao3",
+      "date": "2026-11-30",
+      "opening": "Neo Grunfeld Defense Classical Original Defense 7.Nc3 dxc4 8.Ne5",
+      "eval_before": 92,
+      "eval_after": 458,
+      "eval_prev": 92,
+      "lichess_url": "https://lichess.org/analysis/standard/r5k1%2F1r3p2%2Fp3p3%2FRpB1P1bp%2F3P2qP%2F2P3P1%2F3Q2K1%2FR7_w_-_-_0_37",
+      "game_url": "https://www.chess.com/game/live/188364329700"
+    },
+    {
+      "id": 20,
+      "type": "material_found",
       "fen": "3r1rk1/1pq1ppbp/p1p3p1/4Nn2/5Q2/2N5/PPPR1PPP/4R1K1 b - - 4 19",
       "orientation": "black",
       "san": "Rxd2",
@@ -603,7 +643,7 @@
       "game_url": "https://www.chess.com/game/live/188298570318"
     },
     {
-      "id": 19,
+      "id": 21,
       "type": "material_found",
       "fen": "3r4/p2q1pk1/2nb3r/3N1p2/5P2/P3PQPp/1P1B3P/R4RK1 w - - 6 28",
       "orientation": "white",
@@ -623,7 +663,7 @@
       "game_url": "https://www.chess.com/game/live/188297290284"
     },
     {
-      "id": 20,
+      "id": 22,
       "type": "material_found",
       "fen": "r1qrk3/pp3p1p/1np3p1/8/3P1b2/3QN3/PP2PPBP/R2R2K1 w - - 0 20",
       "orientation": "white",
@@ -643,7 +683,7 @@
       "game_url": "https://www.chess.com/game/live/188296476314"
     },
     {
-      "id": 21,
+      "id": 23,
       "type": "material_found",
       "fen": "q4rk1/p2nppbp/bp4p1/2p5/3PPB2/1QP5/P2N1PPP/R3K2R b KQ - 1 13",
       "orientation": "black",
@@ -663,7 +703,7 @@
       "game_url": "https://www.chess.com/game/live/188276450836"
     },
     {
-      "id": 22,
+      "id": 24,
       "type": "material_found",
       "fen": "2r2rk1/1bq1bppp/pn2p3/1p2P1B1/3P4/P1N2N1P/1P2Q1P1/3R1RK1 b - - 4 19",
       "orientation": "black",
@@ -683,7 +723,7 @@
       "game_url": "https://www.chess.com/game/live/188258970284"
     },
     {
-      "id": 23,
+      "id": 25,
       "type": "material_found",
       "fen": "2rq1r2/1p1bbpRk/p2ppn1p/8/3NPP1P/2N1Q2B/PPP5/2K4R b - - 0 17",
       "orientation": "black",
@@ -703,7 +743,7 @@
       "game_url": "https://www.chess.com/game/live/188217830926"
     },
     {
-      "id": 24,
+      "id": 26,
       "type": "material_found",
       "fen": "2rq1rk1/pb1nbppp/1p1p1n2/3Np1B1/1PP1P3/3Q1N2/P3BPPP/R4RK1 b - - 11 12",
       "orientation": "black",
@@ -723,7 +763,7 @@
       "game_url": "https://www.chess.com/game/live/188131691530"
     },
     {
-      "id": 25,
+      "id": 27,
       "type": "material_found",
       "fen": "4k3/pr1qpp1n/1ppp2p1/6Bn/2PbP2P/2N5/PP3PQP/3R2RK w - - 0 20",
       "orientation": "white",
@@ -741,46 +781,6 @@
       "eval_prev": 229,
       "lichess_url": "https://lichess.org/analysis/standard/4k3%2Fpr1qpp1n%2F1ppp2p1%2F6Bn%2F2PbP2P%2F2N5%2FPP3PQP%2F3R2RK_w_-_-_0_20",
       "game_url": "https://www.chess.com/game/live/188124502658"
-    },
-    {
-      "id": 26,
-      "type": "material_found",
-      "fen": "b7/Pk6/4p1p1/3Q3p/5PqP/3P4/5P2/4K3 b - - 2 48",
-      "orientation": "black",
-      "san": "exd5",
-      "uci": "e6d5",
-      "best_san": "exd5",
-      "best_uci": "e6d5",
-      "prev_san": "Qd5+",
-      "prev_uci": "c5d5",
-      "opponent": "Slamkillah",
-      "date": "2026-11-26",
-      "opening": "Sicilian Defense 2.Nf3 d6 3.c4 Nf6 4.Nc3",
-      "eval_before": 0,
-      "eval_after": 737,
-      "eval_prev": 0,
-      "lichess_url": "https://lichess.org/analysis/standard/b7%2FPk6%2F4p1p1%2F3Q3p%2F5PqP%2F3P4%2F5P2%2F4K3_b_-_-_2_48",
-      "game_url": "https://www.chess.com/game/live/188069309092"
-    },
-    {
-      "id": 27,
-      "type": "material_found",
-      "fen": "r3r2k/6pp/5q2/3Pp3/2PNQp2/P1R4P/6P1/R6K b - - 0 34",
-      "orientation": "black",
-      "san": "exd4",
-      "uci": "e5d4",
-      "best_san": "exd4",
-      "best_uci": "e5d4",
-      "prev_san": "Nxd4",
-      "prev_uci": "f3d4",
-      "opponent": "GMSelimbey",
-      "date": "2026-11-26",
-      "opening": "Sicilian Defense Open Variation 4...Nf6 5.Bd3",
-      "eval_before": 0,
-      "eval_after": 432,
-      "eval_prev": 0,
-      "lichess_url": "https://lichess.org/analysis/standard/r3r2k%2F6pp%2F5q2%2F3Pp3%2F2PNQp2%2FP1R4P%2F6P1%2FR6K_b_-_-_0_34",
-      "game_url": "https://www.chess.com/game/live/188067414700"
     },
     {
       "id": 28,
