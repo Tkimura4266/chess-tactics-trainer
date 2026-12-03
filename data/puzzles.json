@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "source": "my games: all missed mates in <= 4, newest 10 material tactics each, excluding already-decided games (|eval| before opponent's move < 500cp)",
   "puzzles": [
     {
@@ -585,6 +585,26 @@
     {
       "id": 18,
       "type": "material_found",
+      "fen": "3r2k1/5p1p/1p3Qp1/pBq5/P2n4/6P1/5P1P/5RK1 w - - 10 46",
+      "orientation": "white",
+      "san": "Qxd8+",
+      "uci": "f6d8",
+      "best_san": "Qxd8+",
+      "best_uci": "f6d8",
+      "prev_san": "Nd4",
+      "prev_uci": "c6d4",
+      "opponent": "NestorLamigo_24",
+      "date": "2026-12-03",
+      "opening": "Queens Pawn Opening Pseudo Catalan Variation...5.O O O O 6.c4 c6",
+      "eval_before": -138,
+      "eval_after": 512,
+      "eval_prev": -138,
+      "lichess_url": "https://lichess.org/analysis/standard/3r2k1%2F5p1p%2F1p3Qp1%2FpBq5%2FP2n4%2F6P1%2F5P1P%2F5RK1_w_-_-_10_46",
+      "game_url": "https://www.chess.com/game/live/188615585890"
+    },
+    {
+      "id": 19,
+      "type": "material_found",
       "fen": "1rbq1r2/3nppkp/p2p1np1/2pN4/2p5/1P1P1NP1/P3PPBP/R1Q2RK1 b - - 1 13",
       "orientation": "black",
       "san": "Nxd5",
@@ -603,7 +623,7 @@
       "game_url": "https://www.chess.com/game/live/188534896442"
     },
     {
-      "id": 19,
+      "id": 20,
       "type": "material_found",
       "fen": "r3qrk1/1b1n1ppp/p1p1pn2/1p2N3/1BpPP3/P5PP/1PQ2PB1/R2R2K1 w - - 4 17",
       "orientation": "white",
@@ -623,7 +643,7 @@
       "game_url": "https://www.chess.com/game/live/188530328710"
     },
     {
-      "id": 20,
+      "id": 21,
       "type": "material_found",
       "fen": "1r1q1rk1/5ppp/4p3/2n5/3b4/2N5/PPP1B1PP/R2QK2R b KQ - 1 18",
       "orientation": "black",
@@ -643,7 +663,7 @@
       "game_url": "https://www.chess.com/game/live/188372981680"
     },
     {
-      "id": 21,
+      "id": 22,
       "type": "material_found",
       "fen": "r5k1/1r3p2/p3p3/RpB1P1bp/3P2qP/2P3P1/3Q2K1/R7 w - - 0 37",
       "orientation": "white",
@@ -663,7 +683,7 @@
       "game_url": "https://www.chess.com/game/live/188364329700"
     },
     {
-      "id": 22,
+      "id": 23,
       "type": "material_found",
       "fen": "3r1rk1/1pq1ppbp/p1p3p1/4Nn2/5Q2/2N5/PPPR1PPP/4R1K1 b - - 4 19",
       "orientation": "black",
@@ -683,7 +703,7 @@
       "game_url": "https://www.chess.com/game/live/188298570318"
     },
     {
-      "id": 23,
+      "id": 24,
       "type": "material_found",
       "fen": "3r4/p2q1pk1/2nb3r/3N1p2/5P2/P3PQPp/1P1B3P/R4RK1 w - - 6 28",
       "orientation": "white",
@@ -703,7 +723,7 @@
       "game_url": "https://www.chess.com/game/live/188297290284"
     },
     {
-      "id": 24,
+      "id": 25,
       "type": "material_found",
       "fen": "r1qrk3/pp3p1p/1np3p1/8/3P1b2/3QN3/PP2PPBP/R2R2K1 w - - 0 20",
       "orientation": "white",
@@ -723,7 +743,7 @@
       "game_url": "https://www.chess.com/game/live/188296476314"
     },
     {
-      "id": 25,
+      "id": 26,
       "type": "material_found",
       "fen": "q4rk1/p2nppbp/bp4p1/2p5/3PPB2/1QP5/P2N1PPP/R3K2R b KQ - 1 13",
       "orientation": "black",
@@ -743,7 +763,7 @@
       "game_url": "https://www.chess.com/game/live/188276450836"
     },
     {
-      "id": 26,
+      "id": 27,
       "type": "material_found",
       "fen": "2r2rk1/1bq1bppp/pn2p3/1p2P1B1/3P4/P1N2N1P/1P2Q1P1/3R1RK1 b - - 4 19",
       "orientation": "black",
@@ -761,26 +781,6 @@
       "eval_prev": 48,
       "lichess_url": "https://lichess.org/analysis/standard/2r2rk1%2F1bq1bppp%2Fpn2p3%2F1p2P1B1%2F3P4%2FP1N2N1P%2F1P2Q1P1%2F3R1RK1_b_-_-_4_19",
       "game_url": "https://www.chess.com/game/live/188258970284"
-    },
-    {
-      "id": 27,
-      "type": "material_found",
-      "fen": "2rq1r2/1p1bbpRk/p2ppn1p/8/3NPP1P/2N1Q2B/PPP5/2K4R b - - 0 17",
-      "orientation": "black",
-      "san": "Kxg7",
-      "uci": "h7g7",
-      "best_san": "Kxg7",
-      "best_uci": "h7g7",
-      "prev_san": "Rxg7+",
-      "prev_uci": "g1g7",
-      "opponent": "SARAK0NOR",
-      "date": "2026-11-28",
-      "opening": "Sicilian Defense Open Najdorf Variation 6.Bg5 e6 7.Qf3 Be7 8.O O O",
-      "eval_before": -4,
-      "eval_after": 242,
-      "eval_prev": -4,
-      "lichess_url": "https://lichess.org/analysis/standard/2rq1r2%2F1p1bbpRk%2Fp2ppn1p%2F8%2F3NPP1P%2F2N1Q2B%2FPPP5%2F2K4R_b_-_-_0_17",
-      "game_url": "https://www.chess.com/game/live/188217830926"
     },
     {
       "id": 28,
