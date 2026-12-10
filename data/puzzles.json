@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "source": "my games: all missed mates in <= 4, newest 10 material tactics each, excluding already-decided games (|eval| before opponent's move < 500cp)",
   "puzzles": [
     {
@@ -585,6 +585,46 @@
     {
       "id": 18,
       "type": "material_found",
+      "fen": "r5k1/p1q1p1b1/1pp1b2p/3pP1pP/3P2P1/2NB1R2/PPP2Q2/2K5 b - - 5 22",
+      "orientation": "black",
+      "san": "Bxg4",
+      "uci": "e6g4",
+      "best_san": "Bxg4",
+      "best_uci": "e6g4",
+      "prev_san": "Qf2",
+      "prev_uci": "e2f2",
+      "opponent": "Chessnoob480",
+      "date": "2026-12-10",
+      "opening": "Indian Game 2.Bf4 g6 3.Nc3 d5 4.e3",
+      "eval_before": -77,
+      "eval_after": 199,
+      "eval_prev": -77,
+      "lichess_url": "https://lichess.org/analysis/standard/r5k1%2Fp1q1p1b1%2F1pp1b2p%2F3pP1pP%2F3P2P1%2F2NB1R2%2FPPP2Q2%2F2K5_b_-_-_5_22",
+      "game_url": "https://www.chess.com/game/live/52a04086-f49e-11f1-a9a1-2146e701000f"
+    },
+    {
+      "id": 19,
+      "type": "material_found",
+      "fen": "8/6p1/R4p2/4Pk1p/6r1/5K2/8/8 w - - 1 43",
+      "orientation": "white",
+      "san": "exf6",
+      "uci": "e5f6",
+      "best_san": "exf6",
+      "best_uci": "e5f6",
+      "prev_san": "Kf5",
+      "prev_uci": "g6f5",
+      "opponent": "baza199",
+      "date": "2026-12-09",
+      "opening": "Kings Indian Attack",
+      "eval_before": -390,
+      "eval_after": -9,
+      "eval_prev": -390,
+      "lichess_url": "https://lichess.org/analysis/standard/8%2F6p1%2FR4p2%2F4Pk1p%2F6r1%2F5K2%2F8%2F8_w_-_-_1_43",
+      "game_url": "https://www.chess.com/game/live/a0fc4716-f3d4-11f1-9fd8-4d50b101000f"
+    },
+    {
+      "id": 20,
+      "type": "material_found",
       "fen": "8/6p1/R4p2/4Pk1p/6r1/5K2/8/8 w - - 1 43",
       "orientation": "white",
       "san": "exf6",
@@ -603,7 +643,7 @@
       "game_url": "https://www.chess.com/game/live/189138646994"
     },
     {
-      "id": 19,
+      "id": 21,
       "type": "material_found",
       "fen": "2r3k1/3q1ppp/3bp3/pp1b4/2r2N2/P1PQBP2/1P4PP/3RR1K1 b - - 1 22",
       "orientation": "black",
@@ -623,7 +663,7 @@
       "game_url": "https://www.chess.com/game/live/189047463768"
     },
     {
-      "id": 20,
+      "id": 22,
       "type": "material_found",
       "fen": "Bn1qk1nr/p4pp1/bp2p2p/2ppb3/2PP4/1P4P1/P1Q1PP1P/RNB2RK1 w k - 0 11",
       "orientation": "white",
@@ -643,7 +683,7 @@
       "game_url": "https://www.chess.com/game/live/189040938776"
     },
     {
-      "id": 21,
+      "id": 23,
       "type": "material_found",
       "fen": "2r3r1/5p1k/p6p/1p1pRQ2/2p5/7P/P1q2PP1/4R1K1 b - - 0 28",
       "orientation": "black",
@@ -663,7 +703,7 @@
       "game_url": "https://www.chess.com/game/live/188954033116"
     },
     {
-      "id": 22,
+      "id": 24,
       "type": "material_found",
       "fen": "r1bqkb1r/pp1n2pp/3ppp1n/8/2PN4/2N3P1/PP2PPBP/R1BQK2R w KQkq - 1 8",
       "orientation": "white",
@@ -683,7 +723,7 @@
       "game_url": "https://www.chess.com/game/live/188865381490"
     },
     {
-      "id": 23,
+      "id": 25,
       "type": "material_found",
       "fen": "6k1/5pp1/7p/3p4/6P1/p4P1r/RN6/5K2 b - - 0 39",
       "orientation": "black",
@@ -703,7 +743,7 @@
       "game_url": "https://www.chess.com/game/live/188847664724"
     },
     {
-      "id": 24,
+      "id": 26,
       "type": "material_found",
       "fen": "r3kb1r/p1p1pppp/2n2n2/1p1q4/Q1pP2bN/6P1/PP2PPBP/RNB1K2R w KQkq - 0 8",
       "orientation": "white",
@@ -723,7 +763,7 @@
       "game_url": "https://www.chess.com/game/live/188785618464"
     },
     {
-      "id": 25,
+      "id": 27,
       "type": "material_found",
       "fen": "r5k1/5p2/p1q3pB/1ppN2Q1/3b4/PP4Pb/5P1P/4R1K1 w - - 2 29",
       "orientation": "white",
@@ -741,46 +781,6 @@
       "eval_prev": 17,
       "lichess_url": "https://lichess.org/analysis/standard/r5k1%2F5p2%2Fp1q3pB%2F1ppN2Q1%2F3b4%2FPP4Pb%2F5P1P%2F4R1K1_w_-_-_2_29",
       "game_url": "https://www.chess.com/game/live/188769464634"
-    },
-    {
-      "id": 26,
-      "type": "material_found",
-      "fen": "3r2k1/5p1p/1p3Qp1/pBq5/P2n4/6P1/5P1P/5RK1 w - - 10 46",
-      "orientation": "white",
-      "san": "Qxd8+",
-      "uci": "f6d8",
-      "best_san": "Qxd8+",
-      "best_uci": "f6d8",
-      "prev_san": "Nd4",
-      "prev_uci": "c6d4",
-      "opponent": "NestorLamigo_24",
-      "date": "2026-12-03",
-      "opening": "Queens Pawn Opening Pseudo Catalan Variation...5.O O O O 6.c4 c6",
-      "eval_before": -138,
-      "eval_after": 512,
-      "eval_prev": -138,
-      "lichess_url": "https://lichess.org/analysis/standard/3r2k1%2F5p1p%2F1p3Qp1%2FpBq5%2FP2n4%2F6P1%2F5P1P%2F5RK1_w_-_-_10_46",
-      "game_url": "https://www.chess.com/game/live/188615585890"
-    },
-    {
-      "id": 27,
-      "type": "material_found",
-      "fen": "1rbq1r2/3nppkp/p2p1np1/2pN4/2p5/1P1P1NP1/P3PPBP/R1Q2RK1 b - - 1 13",
-      "orientation": "black",
-      "san": "Nxd5",
-      "uci": "f6d5",
-      "best_san": "Nxd5",
-      "best_uci": "f6d5",
-      "prev_san": "Nd5",
-      "prev_uci": "c3d5",
-      "opponent": "twostep_up",
-      "date": "2026-12-02",
-      "opening": "English Opening Anglo Indian Defense 2.g3 g6 3.Bg2 Bg7",
-      "eval_before": -55,
-      "eval_after": 454,
-      "eval_prev": -55,
-      "lichess_url": "https://lichess.org/analysis/standard/1rbq1r2%2F3nppkp%2Fp2p1np1%2F2pN4%2F2p5%2F1P1P1NP1%2FP3PPBP%2FR1Q2RK1_b_-_-_1_13",
-      "game_url": "https://www.chess.com/game/live/188534896442"
     },
     {
       "id": 28,
