@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-15",
   "source": "my games: all missed mates in <= 4, newest 10 material tactics each, excluding already-decided games (|eval| before opponent's move < 500cp)",
   "puzzles": [
     {
@@ -610,6 +610,26 @@
     {
       "id": 19,
       "type": "material_found",
+      "fen": "r4rk1/pbq1ppbp/1pn3p1/8/3Nn3/4Q3/PPP1BPPP/RNB2RK1 b - - 2 14",
+      "orientation": "black",
+      "san": "Nxd4",
+      "uci": "c6d4",
+      "best_san": "Nxd4",
+      "best_uci": "c6d4",
+      "prev_san": "Qe3",
+      "prev_uci": "d2e3",
+      "opponent": "AstroNoBob",
+      "date": "2026-12-14",
+      "opening": "Sicilian Defense 2.Nf3 d6",
+      "eval_before": 202,
+      "eval_after": 599,
+      "eval_prev": 202,
+      "lichess_url": "https://lichess.org/analysis/standard/r4rk1%2Fpbq1ppbp%2F1pn3p1%2F8%2F3Nn3%2F4Q3%2FPPP1BPPP%2FRNB2RK1_b_-_-_2_14",
+      "game_url": "https://www.chess.com/game/live/c9b68a2a-f7c4-11f1-af41-a2254001000f"
+    },
+    {
+      "id": 20,
+      "type": "material_found",
       "fen": "6k1/5pp1/2B1p2p/4P3/2p2P2/1Q2b1P1/KPP1q2P/8 w - - 0 37",
       "orientation": "white",
       "san": "Qb8+",
@@ -628,7 +648,7 @@
       "game_url": "https://www.chess.com/game/live/be59feed-f6f7-11f1-b87a-4389cf01000f"
     },
     {
-      "id": 20,
+      "id": 21,
       "type": "material_found",
       "fen": "r1bq1rk1/1p1nbppp/p7/4p3/4P1n1/2N1BN1P/PPPQB1P1/R4RK1 b - - 0 13",
       "orientation": "black",
@@ -648,7 +668,7 @@
       "game_url": "https://www.chess.com/game/live/005f64fb-f6d3-11f1-8ab3-4dd61901000f"
     },
     {
-      "id": 21,
+      "id": 22,
       "type": "material_found",
       "fen": "2r3k1/5pp1/2q4p/p3b3/Q7/4N1PP/5P2/5RK1 b - - 9 36",
       "orientation": "black",
@@ -668,7 +688,7 @@
       "game_url": "https://www.chess.com/game/live/d76d9cc0-f61f-11f1-9337-ac181801000f"
     },
     {
-      "id": 22,
+      "id": 23,
       "type": "material_found",
       "fen": "5rk1/3rqpp1/bp2p2p/p1n1P3/2N2P2/6P1/PPQ3BP/2R1R1K1 w - - 3 24",
       "orientation": "white",
@@ -688,7 +708,7 @@
       "game_url": "https://www.chess.com/game/live/a59b89c4-f626-11f1-ac30-38c7bc01000f"
     },
     {
-      "id": 23,
+      "id": 24,
       "type": "material_found",
       "fen": "rnbqkb1r/p4ppp/1p3n2/2ppN3/2P5/6P1/PP1PPPBP/RNBQK2R w KQkq - 0 6",
       "orientation": "white",
@@ -708,7 +728,7 @@
       "game_url": "https://www.chess.com/game/live/a57f0928-f5f3-11f1-8ab3-4dd61901000f"
     },
     {
-      "id": 24,
+      "id": 25,
       "type": "material_found",
       "fen": "2r2rk1/1bqQbppp/p1n1pn2/1p6/4P3/2N1BPP1/PPP3BP/1K1R2NR b - - 0 13",
       "orientation": "black",
@@ -728,7 +748,7 @@
       "game_url": "https://www.chess.com/game/live/9d9b1e2f-f619-11f1-8fb8-9f671601000f"
     },
     {
-      "id": 25,
+      "id": 26,
       "type": "material_found",
       "fen": "5q2/1p3kpQ/p2Npp1p/4n3/3r3P/5P2/PPP5/2K3R1 b - - 6 28",
       "orientation": "black",
@@ -748,7 +768,7 @@
       "game_url": "https://www.chess.com/game/live/21c7ed68-f5f1-11f1-ac30-38c7bc01000f"
     },
     {
-      "id": 26,
+      "id": 27,
       "type": "material_found",
       "fen": "1r1qk2r/p1pn1p2/4p2p/2b1P1p1/2b3Q1/2B3P1/P4PBP/RN2R1K1 w k - 0 17",
       "orientation": "white",
@@ -768,7 +788,7 @@
       "game_url": "https://www.chess.com/game/live/1bb51290-f61a-11f1-9521-8dd04901000f"
     },
     {
-      "id": 27,
+      "id": 28,
       "type": "material_found",
       "fen": "r4rk1/p1p1qppp/8/1pbP1b2/3Nn3/3QP1P1/PP3PBP/R1BR2K1 w - - 2 17",
       "orientation": "white",
@@ -786,26 +806,6 @@
       "eval_prev": 186,
       "lichess_url": "https://lichess.org/analysis/standard/r4rk1%2Fp1p1qppp%2F8%2F1pbP1b2%2F3Nn3%2F3QP1P1%2FPP3PBP%2FR1BR2K1_w_-_-_2_17",
       "game_url": "https://www.chess.com/game/live/dd80c105-f574-11f1-b4e6-9376db01000f"
-    },
-    {
-      "id": 28,
-      "type": "material_found",
-      "fen": "r1bq1rk1/3nbpp1/p2pBn1p/1pp5/4P2B/2PP1N2/PP1N1PPP/2RQ1RK1 b - - 0 11",
-      "orientation": "black",
-      "san": "fxe6",
-      "uci": "f7e6",
-      "best_san": "fxe6",
-      "best_uci": "f7e6",
-      "prev_san": "Bxe6",
-      "prev_uci": "c4e6",
-      "opponent": "MaxRousec",
-      "date": "2026-12-11",
-      "opening": "Sicilian Defense 2.Nf3 d6 3.Bc4 Nf6 4.d3",
-      "eval_before": 38,
-      "eval_after": 373,
-      "eval_prev": 38,
-      "lichess_url": "https://lichess.org/analysis/standard/r1bq1rk1%2F3nbpp1%2Fp2pBn1p%2F1pp5%2F4P2B%2F2PP1N2%2FPP1N1PPP%2F2RQ1RK1_b_-_-_0_11",
-      "game_url": "https://www.chess.com/game/live/447b43b0-f57a-11f1-b87a-4389cf01000f"
     },
     {
       "id": 29,
